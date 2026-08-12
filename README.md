@@ -1,4 +1,4 @@
-# 🍽️ Shady Side Academy E-Dining 
+# 🍽️ Shady Side Academy E-Dining
 
 A web platform that makes school dining easier: students browse the menu with
 nutrition and allergen information, pre-order meals, build custom sandwiches, and
